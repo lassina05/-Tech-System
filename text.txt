@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Tech System CI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- En-tête -->
+    <header>
+      <div class="titre">
+        <img src="image/setting_cogwheel_icon_231265.webp" alt="logo" width="50">
+        <h1>Tech System CI</h1>
+      </div>
+      <hr class="separateur">
+      <!-- Menu -->
+       <!--Gestion du responsive-->
+       <input type="checkbox" id="menu-toggle">
+       <label for="menu-toggle" class="burger">
+        <span></span> 
+        <span></span>
+        <span></span>
+       </label>
+      <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Accueil -->
+    <section id="accueil">
+      <h2>Bienvenue chez Tech System CI</h2>
+    <div class="hero">
+      <p>
+        Nous proposons des formations pratiques pour vous aider à développer vos
+        compétences en informatique.
+      </p>
+    </div>
+      <p>
+        <a href="#services">Découvrir nos services</a>
+      </p>
+    </section>
+    <!--Services -->
+    <section id="services">
+      <h2>Nos services</h2>
+
+      <div class="services">
+        <article>
+          <h3>Développement web</h3>
+
+          <p>Apprenez à créer des sites web avec HTML, CSS et JavaScript.</p>
+        </article>
+
+        <article>
+          <h3>Bureautique</h3>
+
+          <p>Apprenez à utiliser Word, Excel et PowerPoint.</p>
+        </article>
+
+        <article>
+          <h3>Intelligence artificielle</h3>
+
+          <p>Découvrez les outils et les possibilités offertes par l'IA.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="apropos">
+      <h2>À propos de nous</h2>
+
+      <p>
+        Tech System CI accompagne les étudiants, professionnels et débutants
+        dans leur apprentissage de l'informatique.
+      </p>
+
+      <p>
+        Notre objectif est de privilégier une formation simple, pratique et
+        accessible à tous.
+      </p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contactez-nous</h2>
+
+      <p>
+        <strong>Téléphone :</strong>
+        05 04 11 30 05
+      </p>
+
+      <p>
+        <strong>Email :</strong>
+        Techsystemeci@gmail.com
+      </p>
+
+      <p>
+        <strong>Localisation :</strong>
+        Yopougon, Côte d'Ivoire
+      </p>
+
+      <h3>Envoyez-nous un message</h3>
+
+      <form>
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" />
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" />
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+      <p>&copy; 2026 Tech System CI - Tous droits réservés.</p>
+    </footer>
+  </body>
+</html>
